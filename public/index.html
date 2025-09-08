@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Downloader PRO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.0/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎬 TikTok Video Downloader PRO</h1>
+        </div>
+        
+        <div class="input-section">
+            <input type="text" id="usernameInput" placeholder="Masukkan username TikTok (tanpa @) atau URL video">
+            <button id="checkButton">Periksa</button>
+        </div>
+        
+        <div id="countSection" class="hidden">
+            <p>Berapa jumlah video yang ingin ditampilkan?</p>
+            <input type="number" id="videoCount" value="10" min="1">
+            <button id="fetchButton">Ambil Video</button>
+        </div>
+        
+        <div id="videoList" class="hidden">
+            <h2>🎥 Daftar Video TikTok</h2>
+            <div id="videosContainer"></div>
+            <div class="actions">
+                <button id="selectAll">Pilih Semua</button>
+                <button id="downloadSelected">Download Terpilih</button>
+            </div>
+        </div>
+        
+        <div id="progressSection" class="hidden">
+            <h3>📥 Progress Download</h3>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <p id="progressText">Mempersiapkan download...</p>
+            <div id="downloadResults"></div>
+        </div>
+        
+        <div id="errorMessage" class="hidden"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
